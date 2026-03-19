@@ -115,39 +115,6 @@ Add this to your `<head>` tag for instant Tailwind:
 ```html
 <script src="https://cdn.tailwindcss.com"></script>
 ```
-
-### Custom Colors
-Extend Tailwind's theme in your config:
-```js
-theme: {
-  extend: {
-    colors: {
-      dessert: {
-        pink: '#FFB6C1',
-        cream: '#FFFDD0',
-      }
-    }
-  }
-}
-```
-
-### Custom Fonts
-Add Google Fonts and configure in Tailwind:
-```html
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
-```
-```js
-theme: {
-  extend: {
-    fontFamily: {
-      display: ['Playfair Display', 'serif'],
-    }
-  }
-}
-```
-
----
-
 ## 🔍 Troubleshooting
 
 ### Tailwind styles not showing
